@@ -3,7 +3,7 @@
 Provides information regarding Internet and Web Programming taught at VIT (Vellore Institute of Technology)
 (VIT BHOPAL UNIVERSITY)
 
-### Course Instructor :- Dr. Subhsash Chandra Bose 
+### Course Instructor :- Dr. Sreevani Maddukuri 
 
 # Overview 
 
