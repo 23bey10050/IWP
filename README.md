@@ -40,8 +40,7 @@ PHP and MYSQLPHP Basics –Arrays -Functions–Form Handling -File handling –D
 # Contributors
 
 This project was created as a group project with equal contributions from:
-- **Ritu Raj Singh**
-- **Tanmay**
+- **Ritu Raj Singh (23BEY10050)**
 
 Both contributors have equally participated in the development of this course material.
 
